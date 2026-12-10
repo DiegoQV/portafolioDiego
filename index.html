@@ -1,0 +1,183 @@
+<!doctype html>
+<html lang="es">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Portafolio de Diego Armando Quiroz Valdez. Desarrollo web y móvil para negocios desde Chachapoyas, Perú.">
+  <meta name="theme-color" content="#09121f">
+  <meta property="og:title" content="Diego Armando Quiroz Valdez · Desarrollo web y móvil">
+  <meta property="og:description" content="Proyectos de desarrollo web y móvil para negocios de Chachapoyas.">
+  <meta property="og:type" content="website">
+  <meta property="og:locale" content="es_PE">
+  <title>Diego Armando Quiroz Valdez · Desarrollo web y móvil</title>
+  <link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
+  <link rel="preload" href="assets/manrope.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="stylesheet" href="styles.css">
+  <script src="script.js" defer></script>
+</head>
+<body id="inicio">
+  <a class="skip-link" href="#contenido">Saltar al contenido</a>
+
+  <header class="site-header">
+    <div class="shell header-inner">
+      <a class="wordmark" href="#inicio">Diego Quiroz<span>.</span></a>
+      <nav aria-label="Navegación principal">
+        <a href="#inicio">Inicio</a>
+        <a href="#proyectos">Proyectos</a>
+        <a href="#sobre-mi">Sobre mí</a>
+        <a href="#contacto">Contacto</a>
+      </nav>
+    </div>
+  </header>
+
+  <main id="contenido" tabindex="-1">
+    <section class="hero" aria-labelledby="hero-title">
+      <div class="shell">
+        <div class="hero-intro">
+          <div class="intro-copy">
+            <p class="intro-name">Diego Armando Quiroz Valdez</p>
+            <h1 id="hero-title">Desarrollo web y móvil <span>para negocios.</span></h1>
+            <p class="intro-detail">Ayudo a los negocios a mostrar sus servicios, atender consultas y recibir pedidos en línea.</p>
+            <div class="actions">
+              <a class="button button-accent" href="#proyectos">Ver proyectos</a>
+              <a class="text-link" href="https://wa.me/51978410457" target="_blank" rel="noopener">Hablemos</a>
+            </div>
+          </div>
+          <figure class="portrait">
+            <img src="assets/retrato-portada.webp" alt="Retrato de Diego Armando Quiroz Valdez" width="941" height="1280" fetchpriority="high">
+          </figure>
+        </div>
+
+      </div>
+    </section>
+
+    <section class="projects" id="proyectos" aria-labelledby="projects-title">
+      <div class="shell">
+        <div class="projects-heading">
+          <h2 id="projects-title">Proyectos</h2>
+          <nav class="project-strip" aria-label="Acceso directo a los proyectos">
+            <a href="#ppym">PPYM</a>
+            <a href="#mercado-digital">Mercado Digital</a>
+            <a href="#maestro-constructor">Maestro Constructor</a>
+          </nav>
+        </div>
+        <div class="project-grid">
+          <article class="project-card featured" id="ppym" aria-labelledby="ppym-title" data-reveal>
+            <figure class="project-media wide-media">
+              <img src="assets/ppym-asistente.webp" alt="Web de PPYM con el panel del asistente abierto y las opciones de consulta inicial" width="1265" height="712" decoding="async">
+            </figure>
+            <div class="project-copy">
+              <p class="featured-label">Proyecto destacado</p>
+              <h3 id="ppym-title">PPYM</h3>
+              <p class="project-type">Web corporativa con asistente</p>
+              <p>Organicé los servicios y la galería de obras para que los visitantes puedan conocer el trabajo de la empresa. Integré un asistente que orienta las consultas y prepara un resumen para continuar por WhatsApp.</p>
+              <p class="project-tools">Next.js · TypeScript</p>
+              <div class="case-actions">
+                <button class="button button-dark" type="button" data-open-demo aria-haspopup="dialog" hidden>Ver el asistente en acción</button>
+                <a class="text-link" href="https://ppym-constructora.vercel.app/" target="_blank" rel="noopener">Visitar sitio</a>
+              </div>
+            </div>
+          </article>
+
+          <article class="project-card" id="mercado-digital" aria-labelledby="mercado-title" data-reveal>
+            <figure class="project-media market-media">
+              <img class="market-web" src="assets/mercado-web.webp" alt="Mercado Digital en escritorio, con el buscador y la portada de Repuestos" width="1265" height="712" loading="lazy" decoding="async">
+              <img class="market-phone" src="assets/mercado-digital.webp" alt="Mercado Digital en móvil, con el catálogo y la navegación inferior" width="359" height="804" loading="lazy" decoding="async">
+            </figure>
+            <div class="project-copy">
+              <h3 id="mercado-title">Mercado Digital Chachapoyas</h3>
+              <p class="project-type">Marketplace web y móvil</p>
+              <p>Desarrollé el catálogo, el carrito y el flujo de pedidos para un marketplace de Chachapoyas. La web y la app comparten los datos de productos y tiendas.</p>
+              <p class="project-tools">Next.js · React Native · Supabase</p>
+              <div class="case-actions">
+                <a class="button button-outline" href="https://mercadodigitalapp.vercel.app/" target="_blank" rel="noopener">Visitar sitio</a>
+              </div>
+            </div>
+          </article>
+
+          <article class="project-card" id="maestro-constructor" aria-labelledby="maestro-title" data-reveal>
+            <figure class="project-media wide-media">
+              <img src="assets/maestro-galeria.webp" alt="Galería de Maestro Constructor con cuatro proyectos residenciales" width="1265" height="712" loading="lazy" decoding="async">
+            </figure>
+            <div class="project-copy">
+              <h3 id="maestro-title">Maestro Constructor</h3>
+              <p class="project-type">Web y galería de obras</p>
+              <p>Diseñé una galería de obras e incorporé el recorrido en video de una vivienda. Organicé el proceso constructivo para que el visitante pueda conocer el trabajo antes de solicitar una cotización.</p>
+              <p class="project-tools">Next.js · TypeScript</p>
+              <div class="case-actions">
+                <a class="button button-outline" href="https://web-construccion-six.vercel.app/" target="_blank" rel="noopener">Visitar sitio</a>
+              </div>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section class="about" id="sobre-mi" aria-labelledby="about-title">
+      <div class="shell about-inner">
+        <div>
+          <h2 id="about-title">Sobre mí</h2>
+          <p>Estudio Ingeniería de Software y desarrollo sitios web y aplicaciones. Me interesa entender qué necesita cada negocio y convertirlo en una herramienta que sus clientes puedan usar con facilidad.</p>
+        </div>
+        <ul class="skills" aria-label="Tecnologías y herramientas">
+          <li>HTML y CSS</li>
+          <li>JavaScript</li>
+          <li>TypeScript</li>
+          <li>React</li>
+          <li>Next.js</li>
+          <li>React Native</li>
+          <li>Supabase</li>
+          <li>Java</li>
+          <li>Git</li>
+          <li>GitHub</li>
+        </ul>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer" id="contacto" aria-labelledby="contact-title">
+    <div class="shell contact-inner">
+      <div>
+        <h2 id="contact-title">Contacto</h2>
+        <p>Cuéntame sobre el proyecto que tienes en mente o escríbeme sobre una oportunidad de trabajo.</p>
+      </div>
+      <div class="contact-actions">
+        <a class="button button-accent" href="https://wa.me/51978410457">Escríbeme por WhatsApp</a>
+        <p>Chachapoyas, Perú</p>
+      </div>
+    </div>
+    <div class="shell footer-inner">
+      <a class="wordmark" href="#inicio">Diego Quiroz<span>.</span></a>
+      <a class="text-link" href="#inicio">Volver al inicio</a>
+    </div>
+  </footer>
+
+  <dialog class="assistant-demo" id="ppym-demo" aria-labelledby="demo-title">
+    <div class="demo-heading">
+      <h2 id="demo-title">Asistente de PPYM</h2>
+      <form method="dialog"><button class="button button-outline" autofocus>Cerrar</button></form>
+    </div>
+
+    <div class="demo-controls" role="group" aria-label="Pasos de la demostración">
+      <button type="button" aria-pressed="true" aria-controls="demo-inicio">Inicio</button>
+      <button type="button" aria-pressed="false" aria-controls="demo-consulta">Consulta</button>
+      <button type="button" aria-pressed="false" aria-controls="demo-whatsapp">WhatsApp</button>
+    </div>
+
+    <div class="demo-content" aria-live="polite">
+      <figure class="demo-step" id="demo-inicio">
+        <img src="assets/ppym-demo-inicio.webp" alt="Bienvenida del asistente con opciones como Consultar servicios y Cómo empezar" width="414" height="698" loading="lazy">
+        <figcaption><strong>Encuentra por dónde empezar</strong><p>El visitante puede elegir una consulta habitual o escribir su propia pregunta.</p></figcaption>
+      </figure>
+      <figure class="demo-step" id="demo-consulta" hidden>
+        <img src="assets/ppym-consulta.webp" alt="Respuesta del asistente a la consulta Cómo empezar" width="414" height="698" loading="lazy">
+        <figcaption><strong>Recibe orientación</strong><p>En esta consulta de ejemplo, el asistente explica cómo comenzar y qué etapas sigue PPYM.</p></figcaption>
+      </figure>
+      <figure class="demo-step" id="demo-whatsapp" hidden>
+        <img src="assets/ppym-resumen.webp" alt="Campo editable con un borrador y el botón Abrir WhatsApp" width="414" height="698" loading="lazy">
+        <figcaption><strong>Continúa con el equipo</strong><p>El visitante puede revisar o editar el mensaje antes de abrir WhatsApp.</p></figcaption>
+      </figure>
+    </div>
+  </dialog>
+</body>
+</html>
